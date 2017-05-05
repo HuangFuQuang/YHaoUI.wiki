@@ -7,7 +7,7 @@
 <DIV CLASS=”yhao-flexR”></DIV>
 ## 3.设置L固定宽度
 这个需要您手动自行设置，yhaoui规定，若用户不设置，将会使用默认值，默认L宽度：99px
-案例：
+## 案例：
 <div class=”yhao-flex-container”>
   <div class=”yhao-flexL”>
 //内容区
