@@ -1,6 +1,7 @@
-Welcome to the YHaoUI wiki!
+# Welcome to the YHaoUI wiki!
 快速上手
-获取YHaoUI
+## 获取YHaoUI
    YHaoUI是一套基于微信官方样式库weui以及开发规范的移动端基础组件库，同微信原生视觉体验一致，主要用于在微信内开发餐饮服务产品，兼容目前主流操作系统包括ios,Android,后期将增加PC端，VUE版本 除了包含官方Weui所有功能外，还增加了flex布局、购物车、侧边导航、 幕布、 icon等组件以及元素。
 
-使用方法：直接引入YHaoUI.min.css
+##   使用方法
+  直接引入YHaoUI.min.css
